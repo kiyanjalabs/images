@@ -1,2 +1,2 @@
 # images
-Public repository for accessing image 
+Public repository for accessing image remotely
